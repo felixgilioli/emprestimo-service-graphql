@@ -1,0 +1,18 @@
+type Query {
+    emprestimo(id: ID!): Emprestimo
+    emprestimos: [Emprestimo!]!
+}
+
+type Emprestimo {
+    id: ID!
+    nome: String!
+    data: String!
+    valor: Float!
+    parcelas: [Parcela!]!
+}
+
+type Parcela {
+    numero: Int!
+    valor: Float!
+    pago: Boolean!
+}
